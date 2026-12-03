@@ -6,7 +6,7 @@ This wiki documents `uams-web/patches-patchwork`, the Composer package that carr
 
 **Reference**
 
-*   [Patches](Patches): each patch, the file it changes and why it exists.
+*   [Patches](Patches): the patches the package carries, and the two it retired.
 *   [Versioning](Versioning): which change in this package makes which release.
 
 **Maintaining the package**
